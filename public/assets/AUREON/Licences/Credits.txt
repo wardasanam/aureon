@@ -1,0 +1,11 @@
+Portfolio credit for the bathtub and curtain
+
+“Island bath” and “Curtain” by Scopia, © 2014–2020 Emmanuel Puybaret / eTeks and Scopia Visual Interfaces Systems, s.l., via Sweet Home 3D (https://www.sweethome3d.com/importModels.jsp). Licensed under Creative Commons Attribution 3.0 Unported (https://creativecommons.org/licenses/by/3.0/). Converted to GLB, rescaled, repositioned and optimized for mobile use.
+
+Include this credit in your portfolio if you use these models. All other assets are CC0 (https://creativecommons.org/publicdomain/zero/1.0/). See Sources.csv for authors and individual sources. Original Blend Swap URLs are historical identifiers. The exact Sweet Home 3D libraries are in https://deb.debian.org/debian/pool/main/s/sweethome3d-furniture/sweethome3d-furniture_1.8-1_all.deb
+Poly Haven licence information is at https://polyhaven.com/license
+
+Asset notes
+
+All GLBs are independent, Y-up, in metres. Textures are embedded where the original models use them. Some pieces use solid materials. Selected meshes were simplified and some materials adjusted. The king bed measures 2.022 × 2.282 m overall. Kitchen modules are separate. Reuse the dining chair, stool and curtain as instances.
+PBR sets include diffuse (sRGB), OpenGL normals and roughness (both linear). Each 4096 × 2048 panorama has matching 1024 × 512 Radiance HDR lighting. Use the JPG as background and the HDR for reflections and illumination.
